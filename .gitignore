@@ -4,6 +4,7 @@ __pycache__/
 knowledge/catalog-v001.xml
 *.pyc
 .pytest_cache/
+.env
 .venv/
 venv/
 .ipynb_checkpoints/
